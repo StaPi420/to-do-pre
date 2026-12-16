@@ -25,13 +25,13 @@
 1. Склонируйте репозиторий:
 
    ```bash
-   git clone [<repository-url>](https://github.com/StaPi420/to-do-pre)
+   git clone https://github.com/StaPi420/to-do-pre
    ```
 
 2. Перейдите в папку проекта:
 
    ```bash
-   cd [<project-folder>](https://github.com/StaPi420/to-do-pre)
+   cd https://github.com/StaPi420/to-do-pre
    ```
 
 3. Откройте файл `index.html` в браузере.
